@@ -5,32 +5,19 @@
 # Untuk akun asli, gunakan secret CONFIG_YAML di GitHub (lihat PANDUAN.md,
 # bagian "Cara B"). Dua akun di bawah hanya CONTOH, dan karena dry_run: true
 # run harian tidak akan mencoba login memakainya.
-users:
+users: dimasprasetyo519814
   contoh.satu:
-    password: "GANTI-DENGAN-PASSWORD-ASLI"
-    location: ketos
-  contoh.dua:
-    password: "GANTI-DENGAN-PASSWORD-ASLI"
-    location: mrico
+    password: Dimas170605
+    location: Subunit2
 
 locations:
-  ketos:
-    qr_value: 100786
+  Subunit2:
+    qr_value: 102439
     latitude: -8.05003416615755
     longitude: 110.63794901014303
     radius: 50
-  mrico:
-    qr_value: 100790
-    latitude: -8.0914512
-    longitude: 110.6127216
-    radius: 50
-  walikangin:
-    qr_value: 100788
-    latitude: -8.0949441068066
-    longitude: 110.60824398002936
-    radius: 50
 
-default_location: ketos
+default_location: Subunit2
 
 settings:
   idempotent: true
